@@ -23,14 +23,14 @@ The output of Stage 4 is an assembly file that can be executed on an 8086 emulat
 • Functions with parameters and return values  
 • Recursion  
 • Basic error detection, including:  
-  • Array index checking  
-  • Function parameter mismatch  
-  • Duplicate variable declaration  
-  • Undefined variable usage  
-  • Type mismatch  
-  • Return type mismatch  
-  • Modulus by zero  
-  • Undefined function calls  
+    1. Array index checking  
+    2. Function parameter mismatch  
+    3. Duplicate variable declaration  
+    4. Undefined variable usage  
+    5. Type mismatch  
+    6. Return type mismatch  
+    7. Modulus by zero  
+    8. Undefined function calls  
 • Single-line and multi-line comments  
 
 ---
